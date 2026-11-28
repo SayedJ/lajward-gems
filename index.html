@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lajward Gems</title>
+<meta name="description" content="Natural rough and cut gemstones from Afghanistan: lapis lazuli, ruby, garnet, tourmaline, aquamarine and more, sold by weight.">
+<meta property="og:image" content="/assets/gemstone-collection.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a gem dealer's showroom at night, hushed and rich
+   IDEA   a jeweller's velvet tray, each compartment lit in its stone's own colour
+   PICTURE full-bleed film of the whole collection; every stone card is a moving close-up
+   COLOUR obsidian ground, warm white ink; ruby, lapis, emerald, aquamarine and amethyst as working colours
+   TYPE   Cormorant Garamond for names and titles, Manrope for text
+   LAYOUT laptop: hero film full width, title in its dark left corner; phone: title over film, then cards one per row */
+:root{color-scheme:dark;--bg:#0b0a0e;--panel:#15131b;--panel2:#1c1924;--ink:#f4f1ea;--muted:#b8b1c4;--line:#2c2836;
+--ruby:#e0115f;--garnet:#a3172b;--lapis:#3b5bff;--emerald:#16a36b;--aqua:#5ad1e6;--amethyst:#a46be8;--gold:#e9b949;--quartz:#dfe7f0;
+--gems:linear-gradient(90deg,var(--ruby),var(--garnet) 14%,var(--gold) 28%,var(--emerald) 44%,var(--aqua) 60%,var(--lapis) 76%,var(--amethyst));}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.4vw,52px)}
+h3{font-size:28px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.lede{color:var(--muted);font-size:17px;max-width:62ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:600 15px Manrope,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+.btn.solid{background:var(--ink);color:#141018}
+.btn.ghost{border-color:#ffffff55;color:var(--ink);background:#0b0a0e66}
+.stripe{height:4px;background:var(--gems)}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:#0b0a0ee6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;margin-right:auto}
+.logo b{font:700 26px "Cormorant Garamond",serif;letter-spacing:.02em}
+.logo span{color:var(--lapis);font-size:18px;filter:brightness(1.4)}
+nav .links{display:flex;gap:22px;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:var(--muted);font-size:15px}
+nav .links a:hover{color:var(--ink)}
+/* hero */
+.hero{position:relative;min-height:min(88svh,820px);padding-top:56px;display:grid;align-items:end;overflow:hidden;isolation:isolate}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0b0a0ef0 0%,#0b0a0eb0 34%,#0b0a0e00 62%),linear-gradient(0deg,var(--bg) 0%,#0b0a0e00 30%)}
+.hero .wrap{width:100%;padding:0 max(5vw,16px) clamp(32px,5vw,64px)}
+.hero h1{font-size:clamp(40px,5.2vw,72px);max-width:13ch}
+.hero .lede{color:#ddd6e6;max-width:44ch;font-size:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:40px;max-width:820px}
+.facts div{background:#0f0d13d9;padding:14px 18px}
+.facts b{display:block;font:600 26px "Cormorant Garamond",serif;white-space:nowrap}
+.facts span{color:var(--muted);font-size:13px}
+/* palette filter */
+.palette{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 30px}
+.chip{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--ink);font:500 15px Manrope,sans-serif;cursor:pointer}
+.chip i{width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+.chip[aria-pressed=true]{background:var(--ink);color:#141018;border-color:var(--ink)}
+/* stone cards */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.card:hover{border-color:color-mix(in srgb,var(--c) 70%,transparent);transform:translateY(-3px)}
+.card .media{position:relative;aspect-ratio:16/10;background:#000}
+.card video{width:100%;height:100%;object-fit:cover}
+.card .media::after{content:"";position:absolute;inset:auto 0 0;height:3px;background:var(--c)}
+.card[data-id=mixed] .media::after{background:var(--gems)}
+.card .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{display:flex;align-items:center;gap:10px}
+.card h3 i{width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 14px var(--c);flex:none}
+.card p{color:var(--muted);font-size:15px}
+.spec{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.spec dt{color:var(--muted)}
+.spec dd{margin:0}
+.card .ask{margin-top:6px;align-self:flex-start;background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;min-height:44px;padding:0 18px;font:600 14px Manrope,sans-serif;cursor:pointer}
+.card .ask:hover{border-color:var(--c);background:color-mix(in srgb,var(--c) 18%,transparent)}
+.empty{color:var(--muted)}
+/* origin */
+.origin{position:relative;isolation:isolate;overflow:hidden;background:#120d09}
+.origin video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.55}
+.origin::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0b0a0ef5 0%,#0b0a0ed0 45%,#0b0a0e70 100%)}
+.origin .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.regions{display:grid;gap:14px}
+.region{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;background:#0f0d13cc;border:1px solid var(--line);border-radius:16px;padding:18px 20px;backdrop-filter:blur(4px)}
+.region i{grid-row:span 2;width:44px;height:44px;border-radius:12px;background:radial-gradient(circle at 30% 30%,#fff8 0,transparent 40%),var(--c);box-shadow:0 0 22px color-mix(in srgb,var(--c) 60%,transparent)}
+.region b{font:600 22px "Cormorant Garamond",serif}
+.region span{color:var(--muted);font-size:15px}
+.quote{margin-top:26px;padding-left:18px;border-left:2px solid var(--lapis);color:#ddd6e6;font:500 22px/1.35 "Cormorant Garamond",serif}
+/* buying */
+.buy .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px;counter-increment:s}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:700 22px "Cormorant Garamond",serif;background:var(--c);color:#0b0a0e}
+.steps b{display:block;font-size:17px;margin-bottom:2px}
+.steps span{color:var(--muted);font-size:15px}
+.min{position:sticky;top:96px;border-radius:22px;padding:30px;background:linear-gradient(160deg,#2a0f1d,#141a3d 60%,#0d2a26);border:1px solid #ffffff1f}
+.min .big{font:700 clamp(64px,8vw,96px)/1 "Cormorant Garamond",serif;margin:10px 0 4px;white-space:nowrap}
+.min p{color:#ddd6e6}
+.min ul{margin:18px 0 0;padding-left:18px;color:#ddd6e6;display:grid;gap:6px;font-size:15px}
+.min .btn{margin-top:24px;width:100%}
+/* promise + faq */
+.promise{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:32px}
+.promise div{border-top:2px solid var(--c);padding-top:16px}
+.promise b{display:block;font:600 22px "Cormorant Garamond",serif;margin-bottom:6px}
+.promise span{color:var(--muted);font-size:15px}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 22px;margin-top:28px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 20px}
+summary{cursor:pointer;min-height:56px;display:flex;align-items:center;font-weight:600;list-style:none}
+summary::after{content:"+";margin-left:auto;font-size:22px;color:var(--muted)}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);padding-bottom:18px;font-size:15px}
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,4vw,56px);align-items:start}
+.reach{list-style:none;padding:0;display:grid;gap:12px;margin:26px 0 0}
+.reach li{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:14px;padding:14px 18px}
+.reach b{display:block;font-weight:600}
+.reach span{color:var(--muted);font-size:14px}
+.small{color:var(--muted);font-size:13px;margin-top:14px}
+form{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px}
+.f{display:grid;gap:6px}
+.f.full{grid-column:1/-1}
+label{font-size:14px;font-weight:600}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid #3a3547;background:#0f0d13;color:var(--ink);font:16px Manrope,sans-serif}
+textarea{min-height:110px;resize:vertical}
+.hint{font-size:13px;color:var(--muted)}
+.err{font-size:13px;color:#ff7a9c;min-height:0}
+.forms{display:flex;gap:10px;flex-wrap:wrap}
+.forms label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid #3a3547;border-radius:999px;font-weight:500;cursor:pointer}
+.forms input{width:18px;min-height:18px;height:18px;accent-color:var(--ruby)}
+form .btn{grid-column:1/-1;background:var(--ink);color:#141018;min-height:54px;font-size:16px}
+.done{grid-column:1/-1;display:none;border-radius:16px;padding:22px;background:linear-gradient(160deg,#10261f,#141a3d);border:1px solid #ffffff22}
+.done.show{display:block}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+form{position:relative}
+form .btn:disabled{opacity:.6;cursor:wait}
+.done h3{margin-bottom:8px}
+.done p{color:#ddd6e6;font-size:15px}
+footer{border-top:1px solid var(--line);padding:32px max(5vw,16px);color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.promise{grid-template-columns:repeat(2,minmax(0,1fr))}.origin .wrap,.buy .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.min{position:static}}
+@media(max-width:760px){nav .links{display:none}nav .wrap{flex-wrap:nowrap}nav .btn{min-height:44px;padding:0 16px;font-size:14px}.logo b{font-size:22px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.faq{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.grid,.promise{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}.hero{min-height:auto;padding-top:46vw}.hero::after{background:linear-gradient(0deg,var(--bg) 8%,#0b0a0ecc 55%,#0b0a0e33 100%)}.hero video{height:62vw;bottom:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top"><b>LAJWARD</b><span lang="fa">لاجورد</span></a>
+    <div class="links"><a href="#stones">Stones</a><a href="#origin">Origin</a><a href="#buy">How to buy</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+    <a class="btn solid" href="#contact">Request a quote</a>
+  </div>
+  <div class="stripe"></div>
+</nav>
+
+<header class="hero" id="top">
+  <video autoplay muted loop playsinline poster="assets/gemstone-collection.jpg" src="assets/gemstone-collection.mp4"></video>
+  <div class="wrap">
+    <h1>Natural gemstones from the mountains of Afghanistan</h1>
+    <p class="lede">Rough crystals and cut stones, hand-picked at the source and sold by weight to jewellers, cutters, collectors and traders worldwide.</p>
+    <div class="cta"><a class="btn solid" href="#stones">Explore the stones</a><a class="btn ghost" href="#contact">Request a quote</a></div>
+    <div class="facts">
+      <div><b id="fCount">10</b><span>stone types</span></div>
+      <div><b>Rough &amp; cut</b><span>crystals and faceted</span></div>
+      <div><b>By weight</b><span>priced per gram or carat</span></div>
+      <div><b class="minVal">100 g</b><span>minimum order</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="stones">
+  <div class="wrap">
+    <h2>The collection</h2>
+    <p class="lede">Every stone below is in stock now. Pick a colour to narrow the collection, or ask for a quote on any stone and we reply with photos and a video of the actual lot.</p>
+    <div class="palette" id="palette" role="group" aria-label="Filter by colour"></div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No stones in this colour right now.</p>
+  </div>
+</section>
+
+<section class="band origin" id="origin">
+  <video autoplay muted loop playsinline poster="assets/from-the-mine.jpg" src="assets/from-the-mine.mp4" aria-hidden="true"></video>
+  <div class="wrap">
+    <div>
+      <h2>Mined in the Hindu Kush</h2>
+      <p class="lede">Afghanistan is one of the oldest gemstone sources on earth. Its high valleys produce lapis lazuli, ruby, tourmaline, aquamarine, kunzite and emerald, much of it still worked by hand by local miners.</p>
+      <p class="quote">The lapis lazuli of Sar-e-Sang in Badakhshan has been mined for more than 6,000 years. It was traded to ancient Egypt and is set into the golden mask of Tutankhamun.</p>
+      <p class="small">We confirm the exact source of every lot when you ask for a quote.</p>
+    </div>
+    <div class="regions" id="regions"></div>
+  </div>
+</section>
+
+<section class="band buy" id="buy">
+  <div class="wrap">
+    <div>
+      <h2>How buying works</h2>
+      <p class="lede">We sell wholesale lots by weight. You always see the exact stones before you pay.</p>
+      <ol class="steps">
+        <li style="--c:var(--ruby)"><div><b>Choose your stones</b><span>Pick a stone, rough or cut, and the weight you need. Mixed lots are possible.</span></div></li>
+        <li style="--c:var(--gold)"><div><b>Send a request</b><span>Use the form below. Tell us the quality, size and colour you are after.</span></div></li>
+        <li style="--c:var(--emerald)"><div><b>See the real lot</b><span>Within 24 hours we send photos, a short video and the weight of the stones on a calibrated scale, with a price.</span></div></li>
+        <li style="--c:var(--aqua)"><div><b>Pay and receive</b><span>Pay by bank transfer. We pack the lot sealed and insured and send it by tracked courier with full export papers.</span></div></li>
+      </ol>
+      <div class="promise">
+        <div style="--c:var(--ruby)"><b>Natural stones</b><span>Earth-mined, never synthetic or glass.</span></div>
+        <div style="--c:var(--lapis)"><b>Honest about treatment</b><span>Any heating or other treatment is stated on the quote.</span></div>
+        <div style="--c:var(--emerald)"><b>Weighed in front of you</b><span>Every lot is weighed on camera before it ships.</span></div>
+        <div style="--c:var(--amethyst)"><b>Lab reports</b><span>An independent gem lab report can be arranged for any stone.</span></div>
+      </div>
+    </div>
+    <aside class="min">
+      <p>Minimum order per stone type</p>
+      <div class="big minVal">100 g</div>
+      <p>Cut stones can also be ordered by carat. Larger lots get a better price per gram.</p>
+      <ul>
+        <li>Prices depend on colour, clarity and size</li>
+        <li>Quote within 24 hours</li>
+        <li>Worldwide shipping, tracked and insured</li>
+      </ul>
+      <a class="btn solid" href="#contact">Ask for a price</a>
+    </aside>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2>Questions buyers ask</h2>
+    <div class="faq">
+      <details><summary>Are the stones natural?</summary><p>Yes. Every stone is natural and mined in Afghanistan. We never sell synthetic stones, glass or imitations.</p></details>
+      <details><summary>Are any stones treated?</summary><p>Some gemstones are commonly heated or oiled in the trade. If a lot has been treated, the quote says so clearly.</p></details>
+      <details><summary>Why is there a minimum order?</summary><p>We sell wholesale lots straight from the source. The minimum keeps prices low and makes shipping worth it for you.</p></details>
+      <details><summary>Can I see the stones before I pay?</summary><p>Always. You receive photos and a video of the exact stones, weighed on a scale, before you pay anything.</p></details>
+      <details><summary>Do you ship to my country?</summary><p>We ship worldwide by tracked, insured courier with the export papers your customs office needs. Import duty is paid by the buyer.</p></details>
+      <details><summary>Can I get a lab certificate?</summary><p>Yes. We can send any stone to an independent gem lab for a report. The lab fee is added to the quote.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Request a quote</h2>
+      <p class="lede">Tell us what you need and we reply within 24 hours with photos, a video and a price.</p>
+      <ul class="reach">
+        <li style="--c:var(--ruby)"><b>Reply within 24 hours</b><span>with photos, a video and a price</span></li>
+        <li style="--c:var(--emerald)"><b>No obligation</b><span>you only pay once you approve the lot</span></li>
+        <li style="--c:var(--lapis)"><b>Private</b><span>your details are only used to answer you</span></li>
+      </ul>
+          </div>
+    <form id="quote" novalidate>
+      <div class="f"><label for="qName">Full name</label><input id="qName" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="qEmail">Email</label><input id="qEmail" name="email" type="email" autocomplete="email" required></div>
+      <div class="f"><label for="qPhone">Phone or WhatsApp</label><input id="qPhone" name="phone" type="tel" autocomplete="tel"></div>
+      <div class="f"><label for="qCountry">Country</label><input id="qCountry" name="country" autocomplete="country-name"></div>
+      <div class="f"><label for="qStone">Stone</label><select id="qStone" name="stone"></select></div>
+      <div class="f"><label for="qGrams">Quantity in grams</label><input id="qGrams" name="grams" type="number" inputmode="numeric" step="1"><span class="hint" id="qHint"></span><span class="err" id="qErr"></span></div>
+      <div class="f full"><label>Form</label><div class="forms"><label><input type="radio" name="form" value="Rough" checked>Rough</label><label><input type="radio" name="form" value="Cut">Cut</label><label><input type="radio" name="form" value="Both">Both</label></div></div>
+      <div class="f full"><label for="qMsg">What are you looking for?</label><textarea id="qMsg" name="message" placeholder="Colour, size, quality, use (jewellery, cutting, collection)…"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="qHp">Leave empty</label><input id="qHp" name="website" tabindex="-1" autocomplete="off"></div>
+      <button class="btn" type="submit">Send request</button>
+      <div class="done" id="done" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Lajward Gems · Natural gemstones from Afghanistan</span>
+    <span>Website concept by Sayed Jalil Hussaini</span>
+  </div>
+</footer>
+
+<script>
+{
+const MIN_G = 100;
+const stones = [
+ {id:'ruby',name:'Ruby',fam:'red',c:'var(--ruby)',d:'Rough ruby crystals from pink to deep red, with a strong glow under light.',forms:'Rough, cut',h:'9'},
+ {id:'garnet',name:'Garnet',fam:'red',c:'var(--garnet)',d:'Deep red to orange-brown crystals, many with clean, well-formed faces.',forms:'Rough, cut, in matrix',h:'6.5 – 7.5'},
+ {id:'red-cut-gems',name:'Faceted red gems',fam:'red',c:'#ff4d6d',d:'Small calibrated ruby and garnet reds, cut and ready to set in jewellery.',forms:'Cut',h:'7 – 9'},
+ {id:'lapis-lazuli',name:'Lapis lazuli',fam:'blue',c:'var(--lapis)',d:'Royal blue lapis with golden pyrite flecks, in polished slabs and rough.',forms:'Rough, polished',h:'5 – 5.5'},
+ {id:'aquamarine',name:'Aquamarine',fam:'blue',c:'var(--aqua)',d:'Sea-blue crystals, from pale to bright blue, clear enough to cut.',forms:'Rough, cut',h:'7.5 – 8'},
+ {id:'tourmaline',name:'Tourmaline',fam:'green',c:'var(--emerald)',d:'Long green crystals, some with pink and green zones (watermelon).',forms:'Rough, cut',h:'7 – 7.5'},
+ {id:'jade',name:'Jade',fam:'green',c:'#4fb37e',d:'Translucent green pieces, polished into freeforms and cabochons.',forms:'Rough, polished',h:'6 – 6.5'},
+ {id:'amethyst-kunzite',name:'Amethyst & kunzite',fam:'purple',c:'var(--amethyst)',d:'Faceted purple amethyst and soft pink kunzite, plus rough crystals.',forms:'Rough, cut',h:'6.5 – 7'},
+ {id:'fluorite',name:'Fluorite',fam:'purple',c:'#8fd8c0',d:'Banded purple and mint-green crystals, loved by collectors.',forms:'Rough',h:'4'},
+ {id:'quartz',name:'Quartz crystal',fam:'clear',c:'var(--quartz)',d:'Clear rock crystal and smoky quartz points, from small to large.',forms:'Rough, cut',h:'7'},
+ {id:'mixed',img:'gemstone-collection',name:'Mixed parcels',fam:'other',c:'conic-gradient(var(--ruby),var(--gold),var(--emerald),var(--aqua),var(--lapis),var(--amethyst),var(--ruby))',d:'A parcel of several stone types in one order, put together for your shop or collection.',forms:'Rough, cut',h:'Varies'},
+ {id:'jewelry',name:'Gemstone jewellery',fam:'other',c:'var(--gold)',d:'Silver bracelets and pendants set with our own garnets and green stones.',forms:'Finished pieces',h:'By piece'}
+];
+const fams = [['all','All stones','conic-gradient(var(--ruby),var(--gold),var(--emerald),var(--aqua),var(--lapis),var(--amethyst),var(--ruby))'],['red','Red','var(--ruby)'],['blue','Blue','var(--lapis)'],['green','Green','var(--emerald)'],['purple','Purple','var(--amethyst)'],['clear','Clear','var(--quartz)'],['other','Jewellery & mixed','var(--gold)']];
+const regions = [
+ ['Badakhshan','Lapis lazuli from Sar-e-Sang in the Kokcha valley, the world\'s most famous source','var(--lapis)'],
+ ['Jegdalek, Kabul Province','Ruby, found in marble high in the mountains','var(--ruby)'],
+ ['Nuristan & Kunar','Tourmaline, aquamarine and kunzite from pegmatite veins','var(--emerald)'],
+ ['Panjshir valley','Emerald, prized since ancient times','#2bd38a']
+];
+const $ = s => document.querySelector(s);
+const grid = $('#grid'), pal = $('#palette'), sel = $('#qStone');
+document.querySelectorAll('.minVal').forEach(e => e.textContent = MIN_G + ' g');
+$('#qHint').textContent = 'Minimum ' + MIN_G + ' g per stone type';
+$('#qGrams').min = MIN_G;
+grid.innerHTML = stones.map(s => `<article class="card" data-id="${s.id}" data-fam="${s.fam}" style="--c:${s.c}">
+  <div class="media"><video muted loop playsinline preload="none" poster="assets/${s.img||s.id}.jpg" data-src="assets/${s.img||s.id}.mp4" aria-label="${s.name}"></video></div>
+  <div class="body"><h3><i></i>${s.name}</h3><p>${s.d}</p>
+  <dl class="spec"><dt>Form</dt><dd>${s.forms}</dd><dt>Hardness</dt><dd>${s.h}${/\d/.test(s.h)?' (Mohs)':''}</dd><dt>Origin</dt><dd>Afghanistan</dd><dt>Minimum</dt><dd>${s.id==='jewelry'?'1 piece':MIN_G+' g'}</dd></dl>
+  <button class="ask" type="button" data-id="${s.id}">Request a quote</button></div></article>`).join('');
+pal.innerHTML = fams.map(([k,l,c],i) => `<button class="chip" type="button" data-f="${k}" aria-pressed="${i===0}" style="--c:${c}"><i></i>${l}</button>`).join('');
+sel.innerHTML = '<option value="">Choose a stone</option>' + stones.map(s => `<option value="${s.id}">${s.name}</option>`).join('') ;
+$('#regions').innerHTML = regions.map(([n,t,c]) => `<div class="region" style="--c:${c}"><i></i><b>${n}</b><span>${t}</span></div>`).join('');
+pal.addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  pal.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b));
+  let n = 0;
+  grid.querySelectorAll('.card').forEach(c => { const on = b.dataset.f === 'all' || c.dataset.fam === b.dataset.f; c.hidden = !on; if (on) n++; });
+  $('#empty').hidden = n > 0;
+});
+grid.addEventListener('click', e => {
+  const b = e.target.closest('.ask'); if (!b) return;
+  sel.value = b.dataset.id;
+  $('#contact').scrollIntoView();
+  setTimeout(() => $('#qName').focus({preventScroll:true}), 400);
+});
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (reduce) document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
+const vio = new IntersectionObserver(es => es.forEach(en => {
+  const v = en.target;
+  if (en.isIntersecting && !reduce) { if (!v.src) v.src = v.dataset.src; v.play().catch(()=>{}); }
+  else v.pause();
+}), {rootMargin:'120px'});
+grid.querySelectorAll('video').forEach(v => vio.observe(v));
+const form = $('#quote'), done = $('#done');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const f = new FormData(form), err = $('#qErr');
+  const g = Number(f.get('grams'));
+  let bad = '';
+  if (!f.get('name').trim()) bad = 'name';
+  else if (!/^\S+@\S+\.\S+$/.test(f.get('email'))) bad = 'email';
+  err.textContent = '';
+  if (f.get('stone') !== 'jewelry' && (!g || g < MIN_G)) { err.textContent = 'Please enter at least ' + MIN_G + ' g.'; if (!bad) bad = 'grams'; }
+  if (bad) { const el = {name:'#qName',email:'#qEmail',grams:'#qGrams'}[bad]; $(el).focus(); if (bad!=='grams') $(el).reportValidity?.(); return; }
+  const stone = stones.find(s => s.id === f.get('stone'))?.name || 'stones';
+  const btn = form.querySelector('button[type=submit]');
+  btn.disabled = true; btn.textContent = 'Sending…';
+  const show = (t, m) => { done.innerHTML = '<h3></h3><p></p>'; done.querySelector('h3').textContent = t; done.querySelector('p').textContent = m; done.classList.add('show'); done.scrollIntoView({block:'nearest'}); };
+  fetch('/api/quote', {method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify(Object.fromEntries(f))})
+    .then(r => r.ok ? r.json() : Promise.reject(r.status))
+    .then(() => { show('Thank you, ' + f.get('name').trim().split(' ')[0], 'We received your request for ' + (g ? g + ' g of ' : '') + stone + ' (' + f.get('form').toLowerCase() + '). We will reply within 24 hours with photos, a video and a price.'); form.querySelectorAll('input:not([type=radio]),textarea').forEach(i => { if (i.id !== 'qHp') i.value = ''; }); })
+    .catch(() => show('Something went wrong', 'Your request could not be sent. Please try again in a few minutes.'))
+    .finally(() => { btn.disabled = false; btn.textContent = 'Send request'; });
+});
+}
+</script>
+</body>
+</html>
